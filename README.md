@@ -67,7 +67,7 @@
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://gitshine.com/trophy?username=rehan0231&theme=radical&no-frame=true&no-bg=true&margin-w=10&column=4" alt="GitHub Trophies" />
+  <img src="https://gitshine.com/trophy?username=rehan0231&theme=radical&no-frame=true&no-bg=true&margin-w=10&column=4&title=Repositories,Experience,Stars,Commits" alt="GitHub Trophies" />
 </div>
 
 ## 🐍 My Contribution Snake
